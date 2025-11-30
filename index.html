@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Construction | Turnkey Hospitality & Commercial Renovations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0f172a', // Slate 900
+                            800: '#1e293b', // Slate 800
+                        },
+                        steel: {
+                            100: '#f1f5f9', // Slate 100
+                            500: '#64748b', // Slate 500
+                            600: '#475569', // Slate 600
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .blueprint-pattern {
+            background-color: #ffffff;
+            opacity: 0.05;
+            background-image:  linear-gradient(#0f172a 1px, transparent 1px), linear-gradient(90deg, #0f172a 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 antialiased bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-navy-900/95 backdrop-blur-sm border-b border-slate-700 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="/public/img/Logo_Legacy_construcion_2.png" alt="Legacy Construction Logo" class="h-12 w-auto">
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-slate-300 hover:text-white text-sm font-medium transition">About Us</a>
+                    <a href="#difference" class="text-slate-300 hover:text-white text-sm font-medium transition">Legacy Difference</a>
+                    <a href="#services" class="text-slate-300 hover:text-white text-sm font-medium transition">Services</a>
+                    <a href="#team" class="text-slate-300 hover:text-white text-sm font-medium transition">Team</a>
+                    <a href="#contact" class="bg-white text-navy-900 px-5 py-2.5 rounded hover:bg-slate-200 transition font-semibold text-sm">Submit Bid Invitation</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-slate-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800 rounded-md">About Us</a>
+                <a href="#difference" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800 rounded-md">Legacy Difference</a>
+                <a href="#services" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800 rounded-md">Services</a>
+                <a href="#team" class="block px-3 py-2 text-base font-medium text-slate-300 hover:text-white hover:bg-slate-800 rounded-md">Team</a>
+                <a href="#contact" class="block w-full text-center mt-4 bg-white text-navy-900 px-5 py-3 rounded font-bold">Submit Bid Invitation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center hero-bg">
+        <div class="absolute inset-0 blueprint-pattern pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full pt-16">
+            <div class="max-w-3xl">
+                <div class="inline-block bg-blue-600/20 border border-blue-500/30 rounded-full px-4 py-1 mb-6 backdrop-blur-md">
+                    <span class="text-blue-200 text-xs font-bold uppercase tracking-widest">Est. 2025 &bull; Operational Excellence</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                    Zero Operational <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-200 to-white">Uncertainty.</span>
+                </h1>
+                <p class="text-xl text-slate-300 mb-10 max-w-2xl font-light leading-relaxed">
+                    Turnkey hospitality renovations and commercial construction backed by MEP precision and total visibility. We construct with the discipline of engineers.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white rounded font-bold transition shadow-lg shadow-blue-900/50 text-center">
+                        Request Technical Audit
+                    </a>
+                    <a href="#difference" class="px-8 py-4 bg-transparent border border-white text-white hover:bg-white/10 rounded font-bold transition text-center">
+                        Our Process
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce hidden md:block">
+            <i class="fa-solid fa-chevron-down text-white/50 text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">About Legacy Construction</h2>
+                    <h3 class="text-4xl font-bold text-navy-900 mb-6">Built on Integrity. <br>Driven by Accountability.</h3>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        Established in 2025, Legacy Construction brings over 30 years of combined experience to the hospitality and commercial sectors. As a <strong>Family-Owned, Minority-Owned Business</strong>, we bring a personal stake to every blueprint we touch.
+                    </p>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        We don't just manage subcontractors; we engineer outcomes. Our foundation is built on deep technical expertise and an unwavering commitment to quality.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8">
+                        <div class="border-l-4 border-navy-900 pl-4">
+                            <div class="text-2xl font-bold text-navy-900 mb-1">Integrity</div>
+                            <div class="text-sm text-slate-500">Transparent dealings, always.</div>
+                        </div>
+                        <div class="border-l-4 border-navy-900 pl-4">
+                            <div class="text-2xl font-bold text-navy-900 mb-1">Quality</div>
+                            <div class="text-sm text-slate-500">MEP precision in every detail.</div>
+                        </div>
+                        <div class="border-l-4 border-navy-900 pl-4">
+                            <div class="text-2xl font-bold text-navy-900 mb-1">Accountability</div>
+                            <div class="text-sm text-slate-500">We own the schedule.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-blue-100 rounded-tl-3xl -z-10"></div>
+                    <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-navy-900 rounded-br-3xl -z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Construction Site Meeting" class="rounded-lg shadow-xl w-full object-cover h-[500px] grayscale hover:grayscale-0 transition duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Legacy Difference (Technology) -->
+    <section id="difference" class="py-24 bg-steel-100 relative overflow-hidden">
+        <!-- Background decorative elements -->
+        <i class="fa-solid fa-tablet-screen-button absolute -right-10 top-20 text-[300px] text-slate-200/50 rotate-12 -z-0"></i>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">The Legacy Difference</h2>
+                <h3 class="text-4xl font-bold text-navy-900 mb-4">We Sell Information, Not Just Construction.</h3>
+                <p class="text-xl text-slate-600">
+                    Leveraging <span class="font-bold text-navy-900">Procore</span> visibility to eliminate the "black box" of construction sites.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded shadow-lg border-t-4 border-blue-600 hover:-translate-y-1 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fa-solid fa-list-check text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 mb-3">Real-Time Daily Logs</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Never wonder about site progress. View comprehensive daily logs including manpower counts, weather delays, and work completed, updated every 24 hours.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded shadow-lg border-t-4 border-navy-900 hover:-translate-y-1 transition duration-300">
+                    <div class="w-14 h-14 bg-slate-100 rounded-full flex items-center justify-center text-navy-900 mb-6">
+                        <i class="fa-solid fa-camera text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 mb-3">Visual Verification</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        A picture is worth a thousand change orders. Access a live stream of photo documentation organized by location and trade. You see what we see.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded shadow-lg border-t-4 border-blue-600 hover:-translate-y-1 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-50 rounded-full flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fa-solid fa-chart-gantt text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 mb-3">Schedule Certainty</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Our schedules aren't just PDFs; they are living documents. Track critical path milestones and material procurement status in real-time.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <div class="inline-flex items-center bg-navy-900 text-white rounded-full px-6 py-2 shadow-lg">
+                    <i class="fa-solid fa-check-circle text-green-400 mr-3"></i>
+                    <span class="font-medium">Powered by Procore Technology</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2">Our Capabilities</h2>
+                <h3 class="text-4xl font-bold text-navy-900">Precision Services</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-0 divide-y md:divide-y-0 md:divide-x divide-slate-200 border border-slate-200 rounded-lg overflow-hidden">
+                <!-- Service 1 -->
+                <div class="group relative p-10 bg-white hover:bg-slate-50 transition">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-navy-900 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    <i class="fa-solid fa-hotel text-4xl text-slate-400 group-hover:text-navy-900 transition mb-6"></i>
+                    <h4 class="text-2xl font-bold text-navy-900 mb-4">Hospitality Renovations (PIPs)</h4>
+                    <p class="text-slate-600 mb-6">
+                        Executing Property Improvement Plans while minimizing guest disruption. From lobby refreshes to full guestroom rollouts, we understand the operational needs of active hotels.
+                    </p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>Lobby & Public Space</li>
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>Guestroom Model Rooms</li>
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>FF&E Installation</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group relative p-10 bg-white hover:bg-slate-50 transition">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-blue-600 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    <i class="fa-solid fa-bolt text-4xl text-slate-400 group-hover:text-blue-600 transition mb-6"></i>
+                    <h4 class="text-2xl font-bold text-navy-900 mb-4">Critical Infrastructure (MEP)</h4>
+                    <p class="text-slate-600 mb-6">
+                        Backed by electrical engineering leadership, we specialize in the complex veins of your building. We handle mechanical, electrical, and plumbing upgrades with clinical precision.
+                    </p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>Switchgear Upgrades</li>
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>HVAC Retrofits</li>
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>Energy Management</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group relative p-10 bg-white hover:bg-slate-50 transition">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-navy-900 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    <i class="fa-solid fa-drafting-compass text-4xl text-slate-400 group-hover:text-navy-900 transition mb-6"></i>
+                    <h4 class="text-2xl font-bold text-navy-900 mb-4">Tenant Improvements</h4>
+                    <p class="text-slate-600 mb-6">
+                        High-end commercial build-outs delivered on time. We bridge the gap between tenant vision and landlord requirements to create functional, beautiful workspaces.
+                    </p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>Corporate Office</li>
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>Retail White Box</li>
+                        <li><i class="fa-solid fa-angle-right text-blue-600 mr-2"></i>Adaptive Reuse</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Team -->
+    <section id="team" class="py-24 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-sm font-bold text-blue-400 uppercase tracking-widest mb-2">Leadership</h2>
+                <h3 class="text-4xl font-bold text-white">Meet the Partners</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Team Member 1 -->
+                <div class="bg-navy-800 rounded-lg overflow-hidden group">
+                    <div class="h-64 overflow-hidden relative">
+                         <!-- Placeholder for Raymond -->
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Raymond Ysabel" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-900 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-white">Raymond Ysabel</h4>
+                        <p class="text-blue-400 text-sm font-medium mb-4 uppercase tracking-wider">CEO | Electrical Engineer</p>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            With a background in complex electrical systems, Raymond ensures that the technical backbone of every Legacy project meets rigorous engineering standards.
+                        </p>
+                        <div class="mt-4 flex space-x-3">
+                            <a href="#" class="text-slate-400 hover:text-white"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                            <a href="#" class="text-slate-400 hover:text-white"><i class="fa-solid fa-envelope text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="bg-navy-800 rounded-lg overflow-hidden group">
+                    <div class="h-64 overflow-hidden relative">
+                        <!-- Placeholder for Jason -->
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Jason Schreuders" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-900 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-white">Jason Schreuders</h4>
+                        <p class="text-blue-400 text-sm font-medium mb-4 uppercase tracking-wider">Director of Operations, PMP</p>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            A certified Project Management Professional, Jason translates blueprint vision into field reality. He is the guardian of the schedule and budget.
+                        </p>
+                        <div class="mt-4 flex space-x-3">
+                            <a href="#" class="text-slate-400 hover:text-white"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                            <a href="#" class="text-slate-400 hover:text-white"><i class="fa-solid fa-envelope text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="bg-navy-800 rounded-lg overflow-hidden group">
+                    <div class="h-64 overflow-hidden relative">
+                        <!-- Placeholder for Marisabel -->
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Marisabel Jane" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-900 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-white">Marisabel Jane</h4>
+                        <p class="text-blue-400 text-sm font-medium mb-4 uppercase tracking-wider">Preconstruction</p>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Marisabel leads the critical planning phase. Her expertise in estimating and procurement ensures that projects start with accurate data and realistic expectations.
+                        </p>
+                        <div class="mt-4 flex space-x-3">
+                            <a href="#" class="text-slate-400 hover:text-white"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                            <a href="#" class="text-slate-400 hover:text-white"><i class="fa-solid fa-envelope text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="bg-steel-100 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <!-- Info Side -->
+                <div class="bg-navy-900 p-10 md:w-2/5 text-white flex flex-col justify-between relative overflow-hidden">
+                    <i class="fa-regular fa-building absolute -right-6 -bottom-6 text-9xl text-navy-800 opacity-50"></i>
+                    <div>
+                        <h3 class="text-3xl font-bold mb-6">Let's Build.</h3>
+                        <p class="text-slate-300 mb-8">Ready to bring certainty to your next project? Submit a bid invitation or request a technical audit.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i class="fa-solid fa-location-dot mt-1 text-blue-400 mr-4"></i>
+                                <div>
+                                    <h5 class="font-bold text-white">Headquarters</h5>
+                                    <p class="text-slate-400">2248 Whitewood Dr.<br>Colorado Springs, CO</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fa-solid fa-envelope mt-1 text-blue-400 mr-4"></i>
+                                <div>
+                                    <h5 class="font-bold text-white">Email Us</h5>
+                                    <p class="text-slate-400">bids@legacyconstruction.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-10">
+                        <p class="text-sm text-slate-500">&copy; 2025 Legacy Construction.<br>All rights reserved.</p>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <div class="p-10 md:w-3/5">
+                    <form onsubmit="event.preventDefault(); alert('Thank you for your bid invitation. Our Preconstruction team will review it shortly.');">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-bold text-navy-900 mb-2">Name</label>
+                                <input type="text" class="w-full bg-steel-100 border border-slate-300 rounded px-4 py-3 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-navy-900 mb-2">Company</label>
+                                <input type="text" class="w-full bg-steel-100 border border-slate-300 rounded px-4 py-3 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600" placeholder="Organization Name">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold text-navy-900 mb-2">Email Address</label>
+                            <input type="email" class="w-full bg-steel-100 border border-slate-300 rounded px-4 py-3 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600" placeholder="john@company.com">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold text-navy-900 mb-2">Project Details</label>
+                            <textarea class="w-full bg-steel-100 border border-slate-300 rounded px-4 py-3 h-32 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600" placeholder="Location, Scope, and Timeline..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded transition shadow-lg">
+                            Submit Bid Invitation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
